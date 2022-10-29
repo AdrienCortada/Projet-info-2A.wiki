@@ -32,6 +32,8 @@ https://fastapi.tiangolo.com/tutorial/handling-errors/
 
 ### Business_object
 
+> Le modèle je suis toujours pas fan, mais j'imagine que si vous arrivez a travailler avec c'est que c'est clair pour vous
+ 
 Pour les cas ou vous voulez renvoyer une erreur, au lieu que la fonction renvoie un string ou un dict
 
 ```python
