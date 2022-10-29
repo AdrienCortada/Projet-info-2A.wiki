@@ -34,7 +34,7 @@ https://fastapi.tiangolo.com/tutorial/handling-errors/
 
 Pour les cas ou vous voulez renvoyer une erreur, au lieu que la fonction renvoie un string ou un dict
 
-```python=
+```python
 def delete_meta_type(nom_meta_type):
         if nom_meta_type in Meta_type.dict_meta_type : 
             del Meta_type.dict_meta_type[nom_meta_type]
@@ -44,7 +44,7 @@ def delete_meta_type(nom_meta_type):
 ```
 
 Jetez une exception
-```python=
+```python
 def delete_meta_type(nom_meta_type):
         if nom_meta_type in Meta_type.dict_meta_type : 
             del Meta_type.dict_meta_type[nom_meta_type]
